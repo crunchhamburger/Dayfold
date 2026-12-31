@@ -42,4 +42,6 @@ npm test
 
 The [task picker tests](tests/focus-pick.test.mjs) cover 28 fixed examples and 1,208 independently generated inputs. The [scheduler tests](tests/gravity.test.mjs) compare the slot finder against an independent search across 20,000 schedules and check conflicts, deadlines and undo.
 
+Run `node tools/check-coverage.mjs` to try [eight deliberate changes](tools/check-coverage.mjs) in memory. One changes how a deadline of zero is compared. It passes the 28 fixed examples but changes 80 decisions in the larger set. The original passes both.
+
 [Font licenses](planner/public/vendor/gravity)
