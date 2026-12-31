@@ -1,0 +1,59 @@
+html[data-dayfold] #gravity {
+  --canvas: #16090f;
+  --desk-bg: #1d0e14;
+  --desk-soft: #2b171f;
+  --desk-raised: #371e27;
+  --desk-line: #4f2e3a;
+  --desk-rule: #41232f;
+  --txt: #ffeddb;
+  --muted: #c7abb1;
+  --low: #ba959f;
+  --high: #ff8076;
+  --mint: #85d7bf;
+  --warn: #ffc599;
+}
+html[data-dayfold][data-theme='light'] #gravity {
+  --canvas: #f9f7f2;
+  --desk-bg: #fffefa;
+  --desk-soft: #f0ede8;
+  --desk-raised: #e9e7e0;
+  --desk-line: #d7d4cc;
+  --desk-rule: #e4e1d9;
+  --txt: #131717;
+  --muted: #606563;
+  --low: #6c6a68;
+  --high: #00594f;
+  --mint: #086857;
+  --warn: #9c480e;
+  color-scheme: light;
+}
+html[data-dayfold] #gravity::backdrop {
+  background: var(--bg);
+}
+html[data-dayfold] #gravity :is(.gd-primary, .gd-btn.primary, .primary, [aria-pressed='true'].gd-choice) {
+  color: var(--accent-ink);
+  background: var(--accent);
+}
+html[data-dayfold] #gravity {
+  --df-hover-accent: color-mix(in srgb, var(--high) 90%, var(--txt));
+  --df-alert-bg: color-mix(in srgb, var(--warn) 11%, var(--desk-bg));
+}
+html[data-dayfold] #gravity .gd-grid {
+  opacity: 0.46;
+}
+html[data-dayfold][data-theme='light'] #gravity .gd-grid {
+  opacity: 0.16;
+}
+html[data-dayfold][data-theme='light'] #gravity .gd-satellite {
+  background: var(--bg-elev);
+  box-shadow: 0 3px 7px #35231509;
+}
+html[data-dayfold] #gravity .gd-satellite:is(:hover, .is-selected) {
+  background: var(--desk-soft);
+}
+html[data-dayfold][data-desktop] .brand .planner-name {
+  margin-right: 2px;
+}
+html[data-dayfold] #gravity .gd-compare-open {
+  color: var(--high);
+}

@@ -1,0 +1,12 @@
+{
+  "name": "dayfold",
+  "version": "1.0.0",
+  "description": "A local day planner with a draggable time dial and a task picker.",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

@@ -1,0 +1,81 @@
+@font-face {
+  font-family: 'Dayfold';
+  src: url('../vendor/gravity/funnel-sans.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Dayfold Display';
+  src: url('../vendor/gravity/funnel-display.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+html:is([data-dayfold], [data-dayfold-window]) {
+  --font-body: 'Dayfold', system-ui, -apple-system, sans-serif;
+  --font-display: 'Dayfold Display', 'Dayfold', system-ui, sans-serif;
+  --u: clamp(0.707px, min(0.065104167vw, 0.09765625vh), 1.212px);
+  --header: max(56px, calc(var(--u) * 89));
+  --indent: clamp(20px, calc(var(--u) * 40), 52px);
+  --edge: clamp(20px, 3.5vw, 64px);
+  --ease: cubic-bezier(0.22, 0.65, 0.25, 1);
+  --fg-faint: var(--fg-muted);
+  --df-hover: color-mix(in srgb, var(--fg) 5%, transparent);
+  --df-fill: color-mix(in srgb, var(--accent) 9%, var(--bg-elev));
+  --df-accent-tint: color-mix(in srgb, var(--accent) 12%, transparent);
+  --heat-1: color-mix(in srgb, var(--accent) 8%, transparent);
+  --heat-2: color-mix(in srgb, var(--accent) 20%, transparent);
+}
+html:is([data-dayfold], [data-dayfold-window])[data-theme='light'] {
+  --bg: #faf7f3;
+  --bg-elev: #fffdfa;
+  --bg-elev2: #f0ede7;
+  --fg: #0c0c11;
+  --fg-muted: #636066;
+  --line: #dedad4;
+  --line-strong: #c6c4bf;
+  --dot: #d4cec7;
+  --accent: #004f46;
+  --accent-ink: #fffefa;
+  --danger: #ae3927;
+  --warn: #975118;
+  --ok: #16654f;
+  --df-paper: #faf7f3;
+  --df-ink: #0a0a0f;
+  --df-headline: #0a090f;
+  --df-rule: #a7a6a7;
+  --df-header-rule: #c8c6c4;
+  --df-entry: rgba(255, 255, 255, 0.64);
+  --df-entry-border: #afafb4;
+  --df-hint: #626165;
+  --df-avatar: #dedfd3;
+  --df-over: #fffdfa;
+  color-scheme: light;
+}
+html:is([data-dayfold], [data-dayfold-window])[data-theme='dark'] {
+  --bg: #15070e;
+  --bg-elev: #201016;
+  --bg-elev2: #301820;
+  --fg: #fbeedd;
+  --fg-muted: #c8aba9;
+  --line: #40222d;
+  --line-strong: #65404a;
+  --dot: #432833;
+  --accent: #ff625d;
+  --accent-ink: #18080d;
+  --danger: #ff978a;
+  --warn: #f9be82;
+  --ok: #8dd7b9;
+  --df-paper: #13040b;
+  --df-ink: #ffeeda;
+  --df-headline: #ffe6cd;
+  --df-rule: #803247;
+  --df-header-rule: #6a2c40;
+  --df-entry: #32101d;
+  --df-entry-border: #995769;
+  --df-hint: #cda5a4;
+  --df-avatar: #37141e;
+  --df-over: #240e16;
+  color-scheme: dark;
+}
